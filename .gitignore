@@ -1,0 +1,64 @@
+
+# Maven build directory
+target/
+
+# Compiled Java files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Maven wrapper - keep these files in Git
+# .mvn/wrapper/maven-wrapper.jar
+# mvnw
+# mvnw.cmd
+
+# Eclipse IDE files
+.project
+.classpath
+.settings/
+.factorypath
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+logs/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Test execution reports
+allure-results/
+allure-report/
+surefire-reports/
+failsafe-reports/
+
+# Environment-specific configuration
+.env
+.env.*
+!.env.example
+
+# Local configuration and secrets
+application-local.properties
+config-local.properties
+
+# Java crash dumps
+hs_err_pid*
+
