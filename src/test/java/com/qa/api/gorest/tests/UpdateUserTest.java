@@ -37,7 +37,7 @@ public class UpdateUserTest extends BaseTest{
 		//update the user using put call
 		//update the same user object properties
 		user.setName("Aman");
-		user.setEmail("aman@mailinator.com");
+		user.setEmail(StringUtils.randomEmailIds());
 		Response putResponse = restClient.put(GO_REST_BASE_URL, GOREST_USERS_ENDPOINT+"/"+userId, user, null, null, AuthType.BEARER_TOKEN, ContentType.JSON);
 		Assert.assertEquals(putResponse.jsonPath().get("name"), user.getName());
 		Assert.assertEquals(putResponse.jsonPath().get("email"), user.getEmail());

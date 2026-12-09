@@ -3,10 +3,12 @@ package com.qa.api.client;
 import static io.restassured.RestAssured.expect;
 
 import java.io.File;
+import java.util.Base64;
 import java.util.Map;
 
 import com.qa.api.constants.AuthType;
 import com.qa.api.exceptions.ApiException;
+import com.qa.api.manager.ConfigManager;
 
 import io.restassured.RestAssured;
 import io.restassured.http.ContentType;
@@ -18,7 +20,6 @@ import static org.hamcrest.Matchers.*;
 public class RestClient {
 	
 	//Define responseSpec
-	private ResponseSpecification responseSpec200 = expect().statusCode(200);
 	private ResponseSpecification responseSpec200or201 = expect().statusCode(anyOf(equalTo(200), equalTo(201)));
 	private ResponseSpecification responseSpec204 = expect().statusCode(204);
 	private ResponseSpecification responseSpec200or404 = expect().statusCode(anyOf(equalTo(200), equalTo(404)));
@@ -30,11 +31,11 @@ public class RestClient {
 		
 		switch (authType) {
 		case BEARER_TOKEN:
-			request.header("Authorization", "Bearer gorest_0cZryA6L35BzcMNYPpdV8uoe1FsWLXxIHc8o840jDJs06b8MJ");
+			request.header("Authorization", ConfigManager.get("bearerToken"));
 			break;
 		
 		case BASIC_AUTH:
-			request.header("Authorization", "Basic ");
+			request.header("Authorization", "Basic " + generateBasicAuthToken());
 			break;
 			
 		case API_KEY:
@@ -50,6 +51,11 @@ public class RestClient {
 			throw new ApiException("####### INVALID API AUTH ###############");
 		}
 		return request;
+	}
+	
+	private String generateBasicAuthToken() {
+		String credentials = ConfigManager.get("basicauthusername").trim()+":"+ConfigManager.get("basicauthpassword").trim();
+		return Base64.getEncoder().encodeToString(credentials.getBytes());
 	}
 	
 	
@@ -127,6 +133,25 @@ public class RestClient {
 		applyParams(request,queryParms,pathParams);
 		
 		Response response = request.body(body).post(endPoint).then().spec(responseSpec200or201).extract().response();
+		response.prettyPrint();
+		return response;
+	}
+	
+	
+	/**
+	 * This method is used to get access token for Oauth2.0 based apis
+	 * @param baseUrl
+	 * @param endPoint
+	 * @param contentType
+	 * @param clientId
+	 * @param clientSecret
+	 * @param grantType
+	 * @return
+	 */
+	public Response post(String baseUrl, String endPoint,ContentType contentType, String clientId, String clientSecret,String grantType) {
+		Response response = RestAssured.given().contentType(contentType).formParam("client_id", clientId)
+		.formParam("client_secret", clientSecret).formParam("grant_type", grantType).when().post(baseUrl+endPoint);
+		
 		response.prettyPrint();
 		return response;
 	}
