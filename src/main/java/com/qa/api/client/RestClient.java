@@ -31,7 +31,7 @@ public class RestClient {
 		
 		switch (authType) {
 		case BEARER_TOKEN:
-			request.header("Authorization", ConfigManager.get("bearerToken"));
+			request.header("Authorization", "Bearer "+ConfigManager.get("bearerToken"));
 			break;
 		
 		case BASIC_AUTH:
@@ -111,7 +111,7 @@ public class RestClient {
 		RequestSpecification request = setUpRequest(baseUrl,authType,contentType);
 		applyParams(request,queryParms,pathParams);
 		
-		Response response = request.body(body).post(endPoint).then().spec(responseSpec200or201).extract().response();
+		Response response = request.urlEncodingEnabled(false).body(body).post(endPoint).then().spec(responseSpec200or201).extract().response();
 		response.prettyPrint();
 		return response;
 	}
@@ -132,7 +132,7 @@ public class RestClient {
 		RequestSpecification request = setUpRequest(baseUrl,authType,contentType);
 		applyParams(request,queryParms,pathParams);
 		
-		Response response = request.body(body).post(endPoint).then().spec(responseSpec200or201).extract().response();
+		Response response = request.urlEncodingEnabled(false).body(body).post(endPoint).then().spec(responseSpec200or201).extract().response();
 		response.prettyPrint();
 		return response;
 	}
@@ -150,7 +150,7 @@ public class RestClient {
 	 */
 	public Response post(String baseUrl, String endPoint,ContentType contentType, String clientId, String clientSecret,String grantType) {
 		Response response = RestAssured.given().contentType(contentType).formParam("client_id", clientId)
-		.formParam("client_secret", clientSecret).formParam("grant_type", grantType).when().post(baseUrl+endPoint);
+		.formParam("client_secret", clientSecret).formParam("grant_type", grantType).when().urlEncodingEnabled(false).post(baseUrl+endPoint);
 		
 		response.prettyPrint();
 		return response;

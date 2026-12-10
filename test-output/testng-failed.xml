@@ -3,12 +3,14 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="com.qa.api.gorest.tests.UpdateUserTest">
+      <class name="com.qa.api.gorest.tests.CreateUserTest">
         <methods>
+          <include name="createUserTest"/>
+          <include name="setBearerToken"/>
           <include name="initSetup"/>
-          <include name="updateUserTest"/>
+          <include name="setup"/>
         </methods>
-      </class> <!-- com.qa.api.gorest.tests.UpdateUserTest -->
+      </class> <!-- com.qa.api.gorest.tests.CreateUserTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
