@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+
+	<listeners>
+		<listener class-name="com.qa.api.listeners.AnnotationTransformer"></listener>
+	</listeners>
+	<test name="fake product test">
+		<classes>
+			<class
+				name="com.qa.api.fakeproduct.tests.GetProductsWithJsonPathTest" />
+		</classes>
+	</test> <!--
+	Test -->
+
+
+	<test name="go rest api create user test">
+		<classes>
+			<class name="com.qa.api.gorest.tests.CreateUserTest" />
+		</classes>
+	</test> <!--
+	Test -->
+
+	<test name="go rest api create user with deserialization test">
+		<classes>
+			<class
+				name="com.qa.api.gorest.tests.CreateUserWithDeserializationTest" />
+		</classes>
+	</test> <!--
+	Test -->
+
+
+	<test name="go rest api delete user test">
+		<classes>
+			<class
+				name="com.qa.api.gorest.tests.DeleteUserTest" />
+		</classes>
+	</test> <!--
+	Test -->
+
+	<test name="go rest api get user test">
+		<classes>
+			<class
+				name="com.qa.api.gorest.tests.GetUserTest" />
+		</classes>
+	</test> <!--
+	Test -->
+
+	<test name="go rest api update user test">
+		<classes>
+			<class
+				name="com.qa.api.gorest.tests.UpdateUserTest" />
+		</classes>
+	</test> <!--
+	Test -->
+
+
+	<test name="heroku api basic auth api test">
+		<classes>
+			<class
+				name="com.qa.api.heroku.tests.BasicAuthAPITest" />
+		</classes>
+	</test> <!--
+	Test -->
+
+	<test name="go rest api schema test">
+		<classes>
+			<class
+				name="com.qa.api.schema.tests.GoRestApiSchemaTest" />
+		</classes>
+	</test> <!--
+	Test -->
+
+	<test name="spotify oauth api test">
+		<classes>
+			<class
+				name="com.qa.api.spotify.tests.SpotifyOauthTest" />
+		</classes>
+	</test> <!--
+	Test -->
+</suite> <!--
+Suite -->

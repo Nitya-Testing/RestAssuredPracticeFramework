@@ -1,25 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="5" passed="4" failed="1" skipped="0">
+<testng-results retried="6" ignored="0" total="20" passed="12" failed="2" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-10T13:27:27 IST" name="Default suite" finished-at="2026-12-10T13:27:31 IST" duration-ms="4176">
+  <suite started-at="2026-12-10T20:55:03 IST" name="Suite" finished-at="2026-12-10T20:55:21 IST" duration-ms="18404">
     <groups>
     </groups>
-    <test started-at="2026-12-10T13:27:27 IST" name="Default test" finished-at="2026-12-10T13:27:31 IST" duration-ms="4176">
-      <class name="com.qa.api.gorest.tests.CreateUserTest">
-        <test-method is-config="true" signature="initSetup()[pri:0, instance:com.qa.api.gorest.tests.CreateUserTest@d737b89]" started-at="2026-12-10T13:27:27 IST" name="initSetup" finished-at="2026-12-10T13:27:27 IST" duration-ms="222" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- initSetup -->
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.api.gorest.tests.CreateUserTest@d737b89]" started-at="2026-12-10T13:27:27 IST" name="setup" finished-at="2026-12-10T13:27:27 IST" duration-ms="100" status="PASS">
+    <test started-at="2026-12-10T20:55:03 IST" name="fake product test" finished-at="2026-12-10T20:55:06 IST" duration-ms="2496">
+      <class name="com.qa.api.fakeproduct.tests.GetProductsWithJsonPathTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.api.fakeproduct.tests.GetProductsWithJsonPathTest@76b1e9b8]" started-at="2026-12-10T20:55:03 IST" name="setup" finished-at="2026-12-10T20:55:03 IST" duration-ms="117" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method is-config="true" signature="setBearerToken()[pri:0, instance:com.qa.api.gorest.tests.CreateUserTest@d737b89]" started-at="2026-12-10T13:27:27 IST" name="setBearerToken" finished-at="2026-12-10T13:27:27 IST" depends-on-methods="com.qa.api.base.BaseTest.setup" duration-ms="1" status="PASS">
+        <test-method signature="getAllProductsTest()[pri:0, instance:com.qa.api.fakeproduct.tests.GetProductsWithJsonPathTest@76b1e9b8]" started-at="2026-12-10T20:55:03 IST" name="getAllProductsTest" finished-at="2026-12-10T20:55:06 IST" duration-ms="2315" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getAllProductsTest -->
+      </class> <!-- com.qa.api.fakeproduct.tests.GetProductsWithJsonPathTest -->
+    </test> <!-- fake product test -->
+    <test started-at="2026-12-10T20:55:06 IST" name="go rest api create user test" finished-at="2026-12-10T20:55:13 IST" duration-ms="7478">
+      <class name="com.qa.api.gorest.tests.CreateUserTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.api.gorest.tests.CreateUserTest@247310d0]" started-at="2026-12-10T20:55:06 IST" name="setup" finished-at="2026-12-10T20:55:06 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setBearerToken()[pri:0, instance:com.qa.api.gorest.tests.CreateUserTest@247310d0]" started-at="2026-12-10T20:55:06 IST" name="setBearerToken" finished-at="2026-12-10T20:55:06 IST" depends-on-methods="com.qa.api.base.BaseTest.setup" duration-ms="7" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setBearerToken -->
-        <test-method signature="createUserTest()[pri:0, instance:com.qa.api.gorest.tests.CreateUserTest@d737b89]" started-at="2026-12-10T13:27:27 IST" name="createUserTest" finished-at="2026-12-10T13:27:29 IST" duration-ms="1749" status="FAIL">
+        <test-method retried="true" signature="createUserTest()[pri:0, instance:com.qa.api.gorest.tests.CreateUserTest@247310d0]" started-at="2026-12-10T20:55:06 IST" name="createUserTest" finished-at="2026-12-10T20:55:06 IST" duration-ms="796" status="SKIP">
           <exception class="java.lang.AssertionError">
             <message>
               <![CDATA[1 expectation failed.
@@ -40,9 +48,6 @@ at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(Abstrac
 at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
 at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
 at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
-at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCall(CallSiteArray.java:45)
-at org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:125)
-at org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:139)
 at io.restassured.internal.ResponseSpecificationImpl.validate(ResponseSpecificationImpl.groovy:101)
 at io.restassured.internal.ValidatableResponseOptionsImpl.spec(ValidatableResponseOptionsImpl.java:288)
 at com.qa.api.client.RestClient.post(RestClient.java:114)
@@ -79,7 +84,172 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createUserTest -->
-        <test-method signature="createUserUsingPojo(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qa.api.gorest.tests.CreateUserTest@d737b89]" started-at="2026-12-10T13:27:29 IST" name="createUserUsingPojo" data-provider="getDataFromCsv" finished-at="2026-12-10T13:27:30 IST" duration-ms="711" status="PASS">
+        <test-method retried="true" signature="createUserTest()[pri:0, instance:com.qa.api.gorest.tests.CreateUserTest@247310d0]" started-at="2026-12-10T20:55:06 IST" name="createUserTest" finished-at="2026-12-10T20:55:07 IST" duration-ms="601" status="SKIP">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[1 expectation failed.
+Expected status code (<200> or <201>) but was <422>.
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: 1 expectation failed.
+Expected status code (<200> or <201>) but was <422>.
+
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:73)
+at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+at io.restassured.internal.ResponseSpecificationImpl.validate(ResponseSpecificationImpl.groovy:101)
+at io.restassured.internal.ValidatableResponseOptionsImpl.spec(ValidatableResponseOptionsImpl.java:288)
+at com.qa.api.client.RestClient.post(RestClient.java:114)
+at com.qa.api.gorest.tests.CreateUserTest.createUserTest(CreateUserTest.java:58)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:829)
+at org.testng.TestRunner.run(TestRunner.java:602)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)
+at org.testng.SuiteRunner.run(SuiteRunner.java:330)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
+at org.testng.TestNG.runSuites(TestNG.java:1099)
+at org.testng.TestNG.run(TestNG.java:1067)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createUserTest -->
+        <test-method retried="true" signature="createUserTest()[pri:0, instance:com.qa.api.gorest.tests.CreateUserTest@247310d0]" started-at="2026-12-10T20:55:07 IST" name="createUserTest" finished-at="2026-12-10T20:55:08 IST" duration-ms="507" status="SKIP">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[1 expectation failed.
+Expected status code (<200> or <201>) but was <422>.
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: 1 expectation failed.
+Expected status code (<200> or <201>) but was <422>.
+
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:73)
+at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+at io.restassured.internal.ResponseSpecificationImpl.validate(ResponseSpecificationImpl.groovy:101)
+at io.restassured.internal.ValidatableResponseOptionsImpl.spec(ValidatableResponseOptionsImpl.java:288)
+at com.qa.api.client.RestClient.post(RestClient.java:114)
+at com.qa.api.gorest.tests.CreateUserTest.createUserTest(CreateUserTest.java:58)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:829)
+at org.testng.TestRunner.run(TestRunner.java:602)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)
+at org.testng.SuiteRunner.run(SuiteRunner.java:330)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
+at org.testng.TestNG.runSuites(TestNG.java:1099)
+at org.testng.TestNG.run(TestNG.java:1067)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createUserTest -->
+        <test-method signature="createUserTest()[pri:0, instance:com.qa.api.gorest.tests.CreateUserTest@247310d0]" started-at="2026-12-10T20:55:08 IST" name="createUserTest" finished-at="2026-12-10T20:55:08 IST" duration-ms="505" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[1 expectation failed.
+Expected status code (<200> or <201>) but was <422>.
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: 1 expectation failed.
+Expected status code (<200> or <201>) but was <422>.
+
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:73)
+at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+at io.restassured.internal.ResponseSpecificationImpl.validate(ResponseSpecificationImpl.groovy:101)
+at io.restassured.internal.ValidatableResponseOptionsImpl.spec(ValidatableResponseOptionsImpl.java:288)
+at com.qa.api.client.RestClient.post(RestClient.java:114)
+at com.qa.api.gorest.tests.CreateUserTest.createUserTest(CreateUserTest.java:58)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:829)
+at org.testng.TestRunner.run(TestRunner.java:602)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)
+at org.testng.SuiteRunner.run(SuiteRunner.java:330)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
+at org.testng.TestNG.runSuites(TestNG.java:1099)
+at org.testng.TestNG.run(TestNG.java:1067)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createUserTest -->
+        <test-method signature="createUserUsingPojo(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qa.api.gorest.tests.CreateUserTest@247310d0]" started-at="2026-12-10T20:55:08 IST" name="createUserUsingPojo" data-provider="getDataFromCsv" finished-at="2026-12-10T20:55:09 IST" duration-ms="800" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -100,7 +270,7 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createUserUsingPojo -->
-        <test-method signature="createUserUsingPojo(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qa.api.gorest.tests.CreateUserTest@d737b89]" started-at="2026-12-10T13:27:30 IST" name="createUserUsingPojo" data-provider="getDataFromCsv" finished-at="2026-12-10T13:27:30 IST" duration-ms="412" status="PASS">
+        <test-method signature="createUserUsingPojo(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qa.api.gorest.tests.CreateUserTest@247310d0]" started-at="2026-12-10T20:55:09 IST" name="createUserUsingPojo" data-provider="getDataFromCsv" finished-at="2026-12-10T20:55:10 IST" duration-ms="797" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -121,7 +291,7 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createUserUsingPojo -->
-        <test-method signature="createUserUsingPojo(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qa.api.gorest.tests.CreateUserTest@d737b89]" started-at="2026-12-10T13:27:30 IST" name="createUserUsingPojo" data-provider="getDataFromCsv" finished-at="2026-12-10T13:27:31 IST" duration-ms="572" status="PASS">
+        <test-method signature="createUserUsingPojo(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:com.qa.api.gorest.tests.CreateUserTest@247310d0]" started-at="2026-12-10T20:55:10 IST" name="createUserUsingPojo" data-provider="getDataFromCsv" finished-at="2026-12-10T20:55:10 IST" duration-ms="587" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -142,11 +312,339 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createUserUsingPojo -->
-        <test-method signature="createUsersUsingJsonFile()[pri:0, instance:com.qa.api.gorest.tests.CreateUserTest@d737b89]" started-at="2026-12-10T13:27:31 IST" name="createUsersUsingJsonFile" finished-at="2026-12-10T13:27:31 IST" duration-ms="551" status="PASS">
+        <test-method retried="true" signature="createUsersUsingJsonFile()[pri:0, instance:com.qa.api.gorest.tests.CreateUserTest@247310d0]" started-at="2026-12-10T20:55:10 IST" name="createUsersUsingJsonFile" finished-at="2026-12-10T20:55:11 IST" duration-ms="698" status="SKIP">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[1 expectation failed.
+Expected status code (<200> or <201>) but was <422>.
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: 1 expectation failed.
+Expected status code (<200> or <201>) but was <422>.
+
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:73)
+at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+at io.restassured.internal.ResponseSpecificationImpl.validate(ResponseSpecificationImpl.groovy:101)
+at io.restassured.internal.ValidatableResponseOptionsImpl.spec(ValidatableResponseOptionsImpl.java:288)
+at com.qa.api.client.RestClient.post(RestClient.java:135)
+at com.qa.api.gorest.tests.CreateUserTest.createUsersUsingJsonFile(CreateUserTest.java:78)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:829)
+at org.testng.TestRunner.run(TestRunner.java:602)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)
+at org.testng.SuiteRunner.run(SuiteRunner.java:330)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
+at org.testng.TestNG.runSuites(TestNG.java:1099)
+at org.testng.TestNG.run(TestNG.java:1067)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createUsersUsingJsonFile -->
+        <test-method retried="true" signature="createUsersUsingJsonFile()[pri:0, instance:com.qa.api.gorest.tests.CreateUserTest@247310d0]" started-at="2026-12-10T20:55:11 IST" name="createUsersUsingJsonFile" finished-at="2026-12-10T20:55:12 IST" duration-ms="617" status="SKIP">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[1 expectation failed.
+Expected status code (<200> or <201>) but was <422>.
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: 1 expectation failed.
+Expected status code (<200> or <201>) but was <422>.
+
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:73)
+at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+at io.restassured.internal.ResponseSpecificationImpl.validate(ResponseSpecificationImpl.groovy:101)
+at io.restassured.internal.ValidatableResponseOptionsImpl.spec(ValidatableResponseOptionsImpl.java:288)
+at com.qa.api.client.RestClient.post(RestClient.java:135)
+at com.qa.api.gorest.tests.CreateUserTest.createUsersUsingJsonFile(CreateUserTest.java:78)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:829)
+at org.testng.TestRunner.run(TestRunner.java:602)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)
+at org.testng.SuiteRunner.run(SuiteRunner.java:330)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
+at org.testng.TestNG.runSuites(TestNG.java:1099)
+at org.testng.TestNG.run(TestNG.java:1067)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createUsersUsingJsonFile -->
+        <test-method retried="true" signature="createUsersUsingJsonFile()[pri:0, instance:com.qa.api.gorest.tests.CreateUserTest@247310d0]" started-at="2026-12-10T20:55:12 IST" name="createUsersUsingJsonFile" finished-at="2026-12-10T20:55:12 IST" duration-ms="611" status="SKIP">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[1 expectation failed.
+Expected status code (<200> or <201>) but was <422>.
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: 1 expectation failed.
+Expected status code (<200> or <201>) but was <422>.
+
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:73)
+at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+at io.restassured.internal.ResponseSpecificationImpl.validate(ResponseSpecificationImpl.groovy:101)
+at io.restassured.internal.ValidatableResponseOptionsImpl.spec(ValidatableResponseOptionsImpl.java:288)
+at com.qa.api.client.RestClient.post(RestClient.java:135)
+at com.qa.api.gorest.tests.CreateUserTest.createUsersUsingJsonFile(CreateUserTest.java:78)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:829)
+at org.testng.TestRunner.run(TestRunner.java:602)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)
+at org.testng.SuiteRunner.run(SuiteRunner.java:330)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
+at org.testng.TestNG.runSuites(TestNG.java:1099)
+at org.testng.TestNG.run(TestNG.java:1067)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createUsersUsingJsonFile -->
+        <test-method signature="createUsersUsingJsonFile()[pri:0, instance:com.qa.api.gorest.tests.CreateUserTest@247310d0]" started-at="2026-12-10T20:55:12 IST" name="createUsersUsingJsonFile" finished-at="2026-12-10T20:55:13 IST" duration-ms="812" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[1 expectation failed.
+Expected status code (<200> or <201>) but was <422>.
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: 1 expectation failed.
+Expected status code (<200> or <201>) but was <422>.
+
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:73)
+at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+at io.restassured.internal.ResponseSpecificationImpl.validate(ResponseSpecificationImpl.groovy:101)
+at io.restassured.internal.ValidatableResponseOptionsImpl.spec(ValidatableResponseOptionsImpl.java:288)
+at com.qa.api.client.RestClient.post(RestClient.java:135)
+at com.qa.api.gorest.tests.CreateUserTest.createUsersUsingJsonFile(CreateUserTest.java:78)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
+at org.testng.internal.invokers.TestInvoker.retryFailed(TestInvoker.java:263)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:62)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:829)
+at org.testng.TestRunner.run(TestRunner.java:602)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)
+at org.testng.SuiteRunner.run(SuiteRunner.java:330)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
+at org.testng.TestNG.runSuites(TestNG.java:1099)
+at org.testng.TestNG.run(TestNG.java:1067)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- createUsersUsingJsonFile -->
       </class> <!-- com.qa.api.gorest.tests.CreateUserTest -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+    </test> <!-- go rest api create user test -->
+    <test started-at="2026-12-10T20:55:13 IST" name="go rest api create user with deserialization test" finished-at="2026-12-10T20:55:14 IST" duration-ms="1270">
+      <class name="com.qa.api.gorest.tests.CreateUserWithDeserializationTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.api.gorest.tests.CreateUserWithDeserializationTest@17fc391b]" started-at="2026-12-10T20:55:13 IST" name="setup" finished-at="2026-12-10T20:55:13 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setAccessToken()[pri:0, instance:com.qa.api.gorest.tests.CreateUserWithDeserializationTest@17fc391b]" started-at="2026-12-10T20:55:13 IST" name="setAccessToken" finished-at="2026-12-10T20:55:13 IST" depends-on-methods="com.qa.api.base.BaseTest.setup" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setAccessToken -->
+        <test-method signature="getAUserTest()[pri:0, instance:com.qa.api.gorest.tests.CreateUserWithDeserializationTest@17fc391b]" started-at="2026-12-10T20:55:13 IST" name="getAUserTest" finished-at="2026-12-10T20:55:14 IST" duration-ms="1257" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getAUserTest -->
+      </class> <!-- com.qa.api.gorest.tests.CreateUserWithDeserializationTest -->
+    </test> <!-- go rest api create user with deserialization test -->
+    <test started-at="2026-12-10T20:55:14 IST" name="go rest api delete user test" finished-at="2026-12-10T20:55:17 IST" duration-ms="2086">
+      <class name="com.qa.api.gorest.tests.DeleteUserTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.api.gorest.tests.DeleteUserTest@23e84203]" started-at="2026-12-10T20:55:14 IST" name="setup" finished-at="2026-12-10T20:55:14 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setBearerToken()[pri:0, instance:com.qa.api.gorest.tests.DeleteUserTest@23e84203]" started-at="2026-12-10T20:55:14 IST" name="setBearerToken" finished-at="2026-12-10T20:55:14 IST" depends-on-methods="com.qa.api.base.BaseTest.setup" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setBearerToken -->
+        <test-method signature="deleteUserTest()[pri:0, instance:com.qa.api.gorest.tests.DeleteUserTest@23e84203]" started-at="2026-12-10T20:55:14 IST" name="deleteUserTest" finished-at="2026-12-10T20:55:17 IST" duration-ms="2078" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteUserTest -->
+      </class> <!-- com.qa.api.gorest.tests.DeleteUserTest -->
+    </test> <!-- go rest api delete user test -->
+    <test started-at="2026-12-10T20:55:17 IST" name="go rest api get user test" finished-at="2026-12-10T20:55:18 IST" duration-ms="1001">
+      <class name="com.qa.api.gorest.tests.GetUserTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.api.gorest.tests.GetUserTest@35841320]" started-at="2026-12-10T20:55:17 IST" name="setup" finished-at="2026-12-10T20:55:17 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setBearerToken()[pri:0, instance:com.qa.api.gorest.tests.GetUserTest@35841320]" started-at="2026-12-10T20:55:17 IST" name="setBearerToken" finished-at="2026-12-10T20:55:17 IST" depends-on-methods="com.qa.api.base.BaseTest.setup" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setBearerToken -->
+        <test-method signature="getAllUsersTest()[pri:0, instance:com.qa.api.gorest.tests.GetUserTest@35841320]" started-at="2026-12-10T20:55:17 IST" name="getAllUsersTest" finished-at="2026-12-10T20:55:17 IST" duration-ms="425" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getAllUsersTest -->
+        <test-method signature="getAllUsersWithQueryParamsTest()[pri:0, instance:com.qa.api.gorest.tests.GetUserTest@35841320]" started-at="2026-12-10T20:55:17 IST" name="getAllUsersWithQueryParamsTest" finished-at="2026-12-10T20:55:18 IST" duration-ms="531" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getAllUsersWithQueryParamsTest -->
+      </class> <!-- com.qa.api.gorest.tests.GetUserTest -->
+    </test> <!-- go rest api get user test -->
+    <test started-at="2026-12-10T20:55:18 IST" name="go rest api update user test" finished-at="2026-12-10T20:55:19 IST" duration-ms="1755">
+      <class name="com.qa.api.gorest.tests.UpdateUserTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.api.gorest.tests.UpdateUserTest@3f4faf53]" started-at="2026-12-10T20:55:18 IST" name="setup" finished-at="2026-12-10T20:55:18 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setBearerToken()[pri:0, instance:com.qa.api.gorest.tests.UpdateUserTest@3f4faf53]" started-at="2026-12-10T20:55:18 IST" name="setBearerToken" finished-at="2026-12-10T20:55:18 IST" depends-on-methods="com.qa.api.base.BaseTest.setup" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setBearerToken -->
+        <test-method signature="updateUserTest()[pri:0, instance:com.qa.api.gorest.tests.UpdateUserTest@3f4faf53]" started-at="2026-12-10T20:55:18 IST" name="updateUserTest" finished-at="2026-12-10T20:55:19 IST" duration-ms="1749" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateUserTest -->
+      </class> <!-- com.qa.api.gorest.tests.UpdateUserTest -->
+    </test> <!-- go rest api update user test -->
+    <test started-at="2026-12-10T20:55:19 IST" name="heroku api basic auth api test" finished-at="2026-12-10T20:55:20 IST" duration-ms="1116">
+      <class name="com.qa.api.heroku.tests.BasicAuthAPITest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.api.heroku.tests.BasicAuthAPITest@45d84a20]" started-at="2026-12-10T20:55:19 IST" name="setup" finished-at="2026-12-10T20:55:19 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="basicAuthApiTest()[pri:0, instance:com.qa.api.heroku.tests.BasicAuthAPITest@45d84a20]" started-at="2026-12-10T20:55:19 IST" name="basicAuthApiTest" finished-at="2026-12-10T20:55:20 IST" duration-ms="1110" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- basicAuthApiTest -->
+      </class> <!-- com.qa.api.heroku.tests.BasicAuthAPITest -->
+    </test> <!-- heroku api basic auth api test -->
+    <test started-at="2026-12-10T20:55:20 IST" name="go rest api schema test" finished-at="2026-12-10T20:55:21 IST" duration-ms="661">
+      <class name="com.qa.api.schema.tests.GoRestApiSchemaTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.api.schema.tests.GoRestApiSchemaTest@536f2a7e]" started-at="2026-12-10T20:55:20 IST" name="setup" finished-at="2026-12-10T20:55:20 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="setBearerToken()[pri:0, instance:com.qa.api.schema.tests.GoRestApiSchemaTest@536f2a7e]" started-at="2026-12-10T20:55:20 IST" name="setBearerToken" finished-at="2026-12-10T20:55:20 IST" depends-on-methods="com.qa.api.base.BaseTest.setup" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setBearerToken -->
+        <test-method signature="getUsersApiSchemaTest()[pri:0, instance:com.qa.api.schema.tests.GoRestApiSchemaTest@536f2a7e]" started-at="2026-12-10T20:55:20 IST" name="getUsersApiSchemaTest" finished-at="2026-12-10T20:55:21 IST" duration-ms="657" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getUsersApiSchemaTest -->
+      </class> <!-- com.qa.api.schema.tests.GoRestApiSchemaTest -->
+    </test> <!-- go rest api schema test -->
+    <test started-at="2026-12-10T20:55:21 IST" name="spotify oauth api test" finished-at="2026-12-10T20:55:21 IST" duration-ms="352">
+      <class name="com.qa.api.spotify.tests.SpotifyOauthTest">
+        <test-method is-config="true" signature="initSetup()[pri:0, instance:com.qa.api.spotify.tests.SpotifyOauthTest@65987993]" started-at="2026-12-10T20:55:03 IST" name="initSetup" finished-at="2026-12-10T20:55:03 IST" duration-ms="238" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initSetup -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.api.spotify.tests.SpotifyOauthTest@65987993]" started-at="2026-12-10T20:55:21 IST" name="setup" finished-at="2026-12-10T20:55:21 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="getAccessToken()[pri:0, instance:com.qa.api.spotify.tests.SpotifyOauthTest@65987993]" started-at="2026-12-10T20:55:21 IST" name="getAccessToken" finished-at="2026-12-10T20:55:21 IST" duration-ms="321" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getAccessToken -->
+      </class> <!-- com.qa.api.spotify.tests.SpotifyOauthTest -->
+    </test> <!-- spotify oauth api test -->
+  </suite> <!-- Suite -->
 </testng-results>

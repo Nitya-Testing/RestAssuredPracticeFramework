@@ -8,61 +8,145 @@
 <body>
 <table>
 <tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
-<tr><th colspan="8">Default suite</th></tr>
-<tr><td><a href="#t0">Default test</a></td><td class="num">4</td><td class="num">0</td><td class="num">0</td><td class="num attn">1</td><td class="num">4,176</td><td></td><td></td></tr>
+<tr><th colspan="8">Suite</th></tr>
+<tr><td><a href="#t0">fake product test</a></td><td class="num">1</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">2,496</td><td></td><td></td></tr>
+<tr class="stripe"><td><a href="#t1">go rest api create user test</a></td><td class="num">3</td><td class="num">0</td><td class="num attn">6</td><td class="num attn">2</td><td class="num">7,478</td><td></td><td></td></tr>
+<tr><td><a href="#t2">go rest api create user with deserialization test</a></td><td class="num">1</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">1,270</td><td></td><td></td></tr>
+<tr class="stripe"><td><a href="#t3">go rest api delete user test</a></td><td class="num">1</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">2,086</td><td></td><td></td></tr>
+<tr><td><a href="#t4">go rest api get user test</a></td><td class="num">2</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">1,001</td><td></td><td></td></tr>
+<tr class="stripe"><td><a href="#t5">go rest api update user test</a></td><td class="num">1</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">1,755</td><td></td><td></td></tr>
+<tr><td><a href="#t6">heroku api basic auth api test</a></td><td class="num">1</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">1,116</td><td></td><td></td></tr>
+<tr class="stripe"><td><a href="#t7">go rest api schema test</a></td><td class="num">1</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">661</td><td></td><td></td></tr>
+<tr><td><a href="#t8">spotify oauth api test</a></td><td class="num">1</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">352</td><td></td><td></td></tr>
+<tr><th>Total</th><th class="num">12</th><th class="num">0</th><th class="num attn">6</th><th class="num attn">2</th><th class="num">18,215</th><th colspan="2"></th></tr>
 </table>
-<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Default suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Default test &#8212; failed</th></tr><tr class="failedeven"><td rowspan="1">com.qa.api.gorest.tests.CreateUserTest</td><td><a href="#m0">createUserTest</a></td><td rowspan="1">1796889447881</td><td rowspan="1">1749</td></tr><tr><th colspan="4">Default test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="4">com.qa.api.gorest.tests.CreateUserTest</td><td><a href="#m1">createUserUsingPojo</a></td><td rowspan="3">1796889450805</td><td rowspan="3">572</td></tr><tr class="passedeven"><td><a href="#m2">createUserUsingPojo</a></td></tr><tr class="passedeven"><td><a href="#m3">createUserUsingPojo</a></td></tr><tr class="passedeven"><td><a href="#m4">createUsersUsingJsonFile</a></td><td rowspan="1">1796889451380</td><td rowspan="1">551</td></tr></tbody>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">fake product test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">com.qa.api.fakeproduct.tests.GetProductsWithJsonPathTest</td><td><a href="#m0">getAllProductsTest</a></td><td rowspan="1">1796916303709</td><td rowspan="1">2315</td></tr></tbody>
+<tbody id="t1"><tr><th colspan="4">go rest api create user test &#8212; failed</th></tr><tr class="failedeven"><td rowspan="2">com.qa.api.gorest.tests.CreateUserTest</td><td><a href="#m1">createUserTest</a></td><td rowspan="1">1796916308106</td><td rowspan="1">505</td></tr><tr class="failedeven"><td><a href="#m2">createUsersUsingJsonFile</a></td><td rowspan="1">1796916312815</td><td rowspan="1">812</td></tr><tr><th colspan="4">go rest api create user test &#8212; retried</th></tr><tr class="retriedeven"><td rowspan="6">com.qa.api.gorest.tests.CreateUserTest</td><td><a href="#m3">createUserTest</a></td><td rowspan="3">1796916306185</td><td rowspan="3">796</td></tr><tr class="retriedeven"><td><a href="#m4">createUserTest</a></td></tr><tr class="retriedeven"><td><a href="#m5">createUserTest</a></td></tr><tr class="retriedeven"><td><a href="#m6">createUsersUsingJsonFile</a></td><td rowspan="3">1796916312200</td><td rowspan="3">611</td></tr><tr class="retriedeven"><td><a href="#m7">createUsersUsingJsonFile</a></td></tr><tr class="retriedeven"><td><a href="#m8">createUsersUsingJsonFile</a></td></tr><tr><th colspan="4">go rest api create user test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="3">com.qa.api.gorest.tests.CreateUserTest</td><td><a href="#m9">createUserUsingPojo</a></td><td rowspan="3">1796916310278</td><td rowspan="3">587</td></tr><tr class="passedeven"><td><a href="#m10">createUserUsingPojo</a></td></tr><tr class="passedeven"><td><a href="#m11">createUserUsingPojo</a></td></tr></tbody>
+<tbody id="t2"><tr><th colspan="4">go rest api create user with deserialization test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">com.qa.api.gorest.tests.CreateUserWithDeserializationTest</td><td><a href="#m12">getAUserTest</a></td><td rowspan="1">1796916313675</td><td rowspan="1">1257</td></tr></tbody>
+<tbody id="t3"><tr><th colspan="4">go rest api delete user test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">com.qa.api.gorest.tests.DeleteUserTest</td><td><a href="#m13">deleteUserTest</a></td><td rowspan="1">1796916314953</td><td rowspan="1">2078</td></tr></tbody>
+<tbody id="t4"><tr><th colspan="4">go rest api get user test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="2">com.qa.api.gorest.tests.GetUserTest</td><td><a href="#m14">getAllUsersTest</a></td><td rowspan="1">1796916317052</td><td rowspan="1">425</td></tr><tr class="passedeven"><td><a href="#m15">getAllUsersWithQueryParamsTest</a></td><td rowspan="1">1796916317500</td><td rowspan="1">531</td></tr></tbody>
+<tbody id="t5"><tr><th colspan="4">go rest api update user test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">com.qa.api.gorest.tests.UpdateUserTest</td><td><a href="#m16">updateUserTest</a></td><td rowspan="1">1796916318054</td><td rowspan="1">1749</td></tr></tbody>
+<tbody id="t6"><tr><th colspan="4">heroku api basic auth api test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">com.qa.api.heroku.tests.BasicAuthAPITest</td><td><a href="#m17">basicAuthApiTest</a></td><td rowspan="1">1796916319815</td><td rowspan="1">1110</td></tr></tbody>
+<tbody id="t7"><tr><th colspan="4">go rest api schema test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">com.qa.api.schema.tests.GoRestApiSchemaTest</td><td><a href="#m18">getUsersApiSchemaTest</a></td><td rowspan="1">1796916320951</td><td rowspan="1">657</td></tr></tbody>
+<tbody id="t8"><tr><th colspan="4">spotify oauth api test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">com.qa.api.spotify.tests.SpotifyOauthTest</td><td><a href="#m19">getAccessToken</a></td><td rowspan="1">1796916321623</td><td rowspan="1">321</td></tr></tbody>
 </table>
-<h2>Default test</h2><h3 id="m0">com.qa.api.gorest.tests.CreateUserTest#createUserTest</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: 1 expectation failed.
+<h2>fake product test</h2><h3 id="m0">com.qa.api.fakeproduct.tests.GetProductsWithJsonPathTest#getAllProductsTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>go rest api create user test</h2><h3 id="m1">com.qa.api.gorest.tests.CreateUserTest#createUserTest</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: 1 expectation failed.
 Expected status code (&lt;200&gt; or &lt;201&gt;) but was &lt;422&gt;.
 
-	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
-	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
-	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
-	at org.codehaus.groovy.reflection.CachedConstructor.invoke(CachedConstructor.java:73)
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validate(ResponseSpecificationImpl.groovy:101)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.spec(ValidatableResponseOptionsImpl.java:288)
+	at com.qa.api.client.RestClient.post(RestClient.java:114)
+	at com.qa.api.gorest.tests.CreateUserTest.createUserTest(CreateUserTest.java:58)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">com.qa.api.gorest.tests.CreateUserTest#createUsersUsingJsonFile</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: 1 expectation failed.
+Expected status code (&lt;200&gt; or &lt;201&gt;) but was &lt;422&gt;.
+
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validate(ResponseSpecificationImpl.groovy:101)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.spec(ValidatableResponseOptionsImpl.java:288)
+	at com.qa.api.client.RestClient.post(RestClient.java:135)
+	at com.qa.api.gorest.tests.CreateUserTest.createUsersUsingJsonFile(CreateUserTest.java:78)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m3">com.qa.api.gorest.tests.CreateUserTest#createUserTest</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: 1 expectation failed.
+Expected status code (&lt;200&gt; or &lt;201&gt;) but was &lt;422&gt;.
+
 	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
 	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallConstructor(CallSiteArray.java:57)
 	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:263)
 	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
 	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
 	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
-	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCall(CallSiteArray.java:45)
-	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:125)
-	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:139)
 	at io.restassured.internal.ResponseSpecificationImpl.validate(ResponseSpecificationImpl.groovy:101)
 	at io.restassured.internal.ValidatableResponseOptionsImpl.spec(ValidatableResponseOptionsImpl.java:288)
 	at com.qa.api.client.RestClient.post(RestClient.java:114)
 	at com.qa.api.gorest.tests.CreateUserTest.createUserTest(CreateUserTest.java:58)
-	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
-	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
-	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
-	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:677)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:221)
-	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50)
-	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:969)
-	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:194)
-	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148)
-	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-	at org.testng.TestRunner.privateRun(TestRunner.java:829)
-	at org.testng.TestRunner.run(TestRunner.java:602)
-	at org.testng.SuiteRunner.runTest(SuiteRunner.java:437)
-	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:431)
-	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:391)
-	at org.testng.SuiteRunner.run(SuiteRunner.java:330)
-	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1256)
-	at org.testng.TestNG.runSuitesLocally(TestNG.java:1176)
-	at org.testng.TestNG.runSuites(TestNG.java:1099)
-	at org.testng.TestNG.run(TestNG.java:1067)
-	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m1">com.qa.api.gorest.tests.CreateUserTest#createUserUsingPojo</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th></tr><tr class="param stripe"><td>Shreya</td><td>female</td><td>active</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m2">com.qa.api.gorest.tests.CreateUserTest#createUserUsingPojo</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th></tr><tr class="param stripe"><td>Atman</td><td>male</td><td>inactive</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m3">com.qa.api.gorest.tests.CreateUserTest#createUserUsingPojo</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th></tr><tr class="param stripe"><td>Aman</td><td>male</td><td>active</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m4">com.qa.api.gorest.tests.CreateUserTest#createUsersUsingJsonFile</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+... Removed 29 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m4">com.qa.api.gorest.tests.CreateUserTest#createUserTest</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: 1 expectation failed.
+Expected status code (&lt;200&gt; or &lt;201&gt;) but was &lt;422&gt;.
+
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validate(ResponseSpecificationImpl.groovy:101)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.spec(ValidatableResponseOptionsImpl.java:288)
+	at com.qa.api.client.RestClient.post(RestClient.java:114)
+	at com.qa.api.gorest.tests.CreateUserTest.createUserTest(CreateUserTest.java:58)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m5">com.qa.api.gorest.tests.CreateUserTest#createUserTest</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: 1 expectation failed.
+Expected status code (&lt;200&gt; or &lt;201&gt;) but was &lt;422&gt;.
+
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validate(ResponseSpecificationImpl.groovy:101)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.spec(ValidatableResponseOptionsImpl.java:288)
+	at com.qa.api.client.RestClient.post(RestClient.java:114)
+	at com.qa.api.gorest.tests.CreateUserTest.createUserTest(CreateUserTest.java:58)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m6">com.qa.api.gorest.tests.CreateUserTest#createUsersUsingJsonFile</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: 1 expectation failed.
+Expected status code (&lt;200&gt; or &lt;201&gt;) but was &lt;422&gt;.
+
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validate(ResponseSpecificationImpl.groovy:101)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.spec(ValidatableResponseOptionsImpl.java:288)
+	at com.qa.api.client.RestClient.post(RestClient.java:135)
+	at com.qa.api.gorest.tests.CreateUserTest.createUsersUsingJsonFile(CreateUserTest.java:78)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m7">com.qa.api.gorest.tests.CreateUserTest#createUsersUsingJsonFile</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: 1 expectation failed.
+Expected status code (&lt;200&gt; or &lt;201&gt;) but was &lt;422&gt;.
+
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validate(ResponseSpecificationImpl.groovy:101)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.spec(ValidatableResponseOptionsImpl.java:288)
+	at com.qa.api.client.RestClient.post(RestClient.java:135)
+	at com.qa.api.gorest.tests.CreateUserTest.createUsersUsingJsonFile(CreateUserTest.java:78)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m8">com.qa.api.gorest.tests.CreateUserTest#createUsersUsingJsonFile</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: 1 expectation failed.
+Expected status code (&lt;200&gt; or &lt;201&gt;) but was &lt;422&gt;.
+
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrapNoCoerce.callConstructor(ConstructorSite.java:108)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validate(ResponseSpecificationImpl.groovy:101)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.spec(ValidatableResponseOptionsImpl.java:288)
+	at com.qa.api.client.RestClient.post(RestClient.java:135)
+	at com.qa.api.gorest.tests.CreateUserTest.createUsersUsingJsonFile(CreateUserTest.java:78)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 29 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m9">com.qa.api.gorest.tests.CreateUserTest#createUserUsingPojo</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th></tr><tr class="param stripe"><td>Shreya</td><td>female</td><td>active</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m10">com.qa.api.gorest.tests.CreateUserTest#createUserUsingPojo</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th></tr><tr class="param stripe"><td>Atman</td><td>male</td><td>inactive</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m11">com.qa.api.gorest.tests.CreateUserTest#createUserUsingPojo</h3><table class="result"><tr class="param"><th>Parameter #1</th><th>Parameter #2</th><th>Parameter #3</th></tr><tr class="param stripe"><td>Aman</td><td>male</td><td>active</td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>go rest api create user with deserialization test</h2><h3 id="m12">com.qa.api.gorest.tests.CreateUserWithDeserializationTest#getAUserTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>go rest api delete user test</h2><h3 id="m13">com.qa.api.gorest.tests.DeleteUserTest#deleteUserTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>go rest api get user test</h2><h3 id="m14">com.qa.api.gorest.tests.GetUserTest#getAllUsersTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m15">com.qa.api.gorest.tests.GetUserTest#getAllUsersWithQueryParamsTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>go rest api update user test</h2><h3 id="m16">com.qa.api.gorest.tests.UpdateUserTest#updateUserTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>heroku api basic auth api test</h2><h3 id="m17">com.qa.api.heroku.tests.BasicAuthAPITest#basicAuthApiTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>go rest api schema test</h2><h3 id="m18">com.qa.api.schema.tests.GoRestApiSchemaTest#getUsersApiSchemaTest</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>spotify oauth api test</h2><h3 id="m19">com.qa.api.spotify.tests.SpotifyOauthTest#getAccessToken</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
 </body>
 </html>
