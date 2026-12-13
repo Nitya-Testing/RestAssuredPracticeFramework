@@ -9,7 +9,9 @@ public class ConfigManager {
 	private static Properties prop = new Properties();
 	
 	static {
-		String fileName = "config.properties";
+		String envName = System.getProperty("env", "prod");
+		System.out.println("🟢🟢🟢*******  Running Testcases on "+envName+ " environment ***********🟢🟢🟢");
+		String fileName = "config_"+envName+".properties";
 		InputStream input = ConfigManager.class.getClassLoader().getResourceAsStream(fileName);
 		
 		if(input!=null) {
@@ -24,7 +26,15 @@ public class ConfigManager {
 	}
 
 	public static String get(String key) {
-		return prop.getProperty(key).trim();
+		String value = prop.getProperty(key);
+
+	    if (value == null || value.trim().isEmpty()) {
+	        throw new RuntimeException(
+	            "Missing or empty property: " + key
+	        );
+	    }
+
+	    return value.trim();
 	}
 
 	public static void set(String key, String value) {

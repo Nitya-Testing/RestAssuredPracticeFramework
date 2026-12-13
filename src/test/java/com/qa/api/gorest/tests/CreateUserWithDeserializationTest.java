@@ -26,7 +26,7 @@ public class CreateUserWithDeserializationTest extends BaseTest {
 	public void getAUserTest() {
 		//POST:
 		
-		User user = new User(null, "Nitya", StringUtils.randomEmailIds(), "male", "active");
+		User user = new User(null,"Nitya", StringUtils.randomEmailIds(), "male", "active");
 		
 		Response response = restClient.post(GO_REST_BASE_URL, GOREST_USERS_ENDPOINT, user, null, null, AuthType.BEARER_TOKEN,ContentType.JSON);
 		int userId = response.jsonPath().getInt("id");

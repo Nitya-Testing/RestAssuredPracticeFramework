@@ -4,14 +4,17 @@ import org.testng.annotations.BeforeSuite;
 import org.testng.annotations.BeforeTest;
 
 import com.qa.api.client.RestClient;
+import com.qa.api.manager.ConfigManager;
 
 import io.qameta.allure.restassured.AllureRestAssured;
 import io.restassured.RestAssured;
 
 public class BaseTest {
 	
+protected static String GO_REST_BASE_URL;
+	
 //******* API BASE URLS *************	
- protected static final String GO_REST_BASE_URL = "https://gorest.co.in";
+ //protected static final String GO_REST_BASE_URL = "https://gorest.co.in";
  protected static final String HEROKU_BASIC_AUTH_BASE_URL = "https://the-internet.herokuapp.com";
  protected static final String SPOTIFY_OAUTH_BASE_URL = "https://accounts.spotify.com";
  protected static final String FAKE_PRODUCT_BASE_URL = "https://fakestoreapi.com";
@@ -37,6 +40,7 @@ public class BaseTest {
  @BeforeSuite
  public void initSetup() {
 	 RestAssured.filters(new AllureRestAssured());
+	 GO_REST_BASE_URL = ConfigManager.get("baseurlgorest");
  }
 
 }
