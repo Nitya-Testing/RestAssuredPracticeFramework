@@ -74,7 +74,7 @@ public class CreateUserTest extends BaseTest{
 	
 	@Test
 	public void createUsersUsingJsonFile() {
-		File userFile = new File("./src/test/resource/json/user.json");
+		File userFile = new File("./src/test/resources/json/user.json");
 		Response response = restClient.post(GO_REST_BASE_URL, GOREST_USERS_ENDPOINT, userFile, null, null, AuthType.BEARER_TOKEN, ContentType.JSON);
 		Assert.assertEquals(response.statusCode(), 201);
 	}
