@@ -11,7 +11,7 @@ import org.apache.poi.ss.usermodel.WorkbookFactory;
 
 public class ExcelUtils {
 
-	private static final String TESTDATA_FILE = "./src/test/resource/testdata/TestData.xlsx";
+	private static final String TESTDATA_FILE = "./src/test/resources/testdata/TestData.xlsx";
 
 	public static Object[][] readData(String sheetName) {
 

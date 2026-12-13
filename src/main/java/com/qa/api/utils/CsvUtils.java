@@ -10,7 +10,7 @@ import com.opencsv.exceptions.CsvException;
 
 public class CsvUtils {
 	
-	private static final String CSV_FILE_PATH = "./src/test/resource/testdata/";
+	private static final String CSV_FILE_PATH = "./src/test/resources/testdata/";
 	private static List<String[]> rows;
 	
 	public static Object[][] csvData(String csvFileName){
