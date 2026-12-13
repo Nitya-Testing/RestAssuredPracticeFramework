@@ -10,7 +10,7 @@ public class ConfigManager {
 	
 	static {
 		String envName = System.getProperty("env", "prod");
-		System.out.println("🟢🟢🟢*******  Running Testcases on "+envName+ " environment ***********🟢🟢🟢");
+		System.out.println("*******  Running Testcases on "+envName+ " environment ***********");
 		String fileName = "config_"+envName+".properties";
 		InputStream input = ConfigManager.class.getClassLoader().getResourceAsStream(fileName);
 		
