@@ -8,6 +8,7 @@ import java.util.Map;
 
 import com.qa.api.constants.AuthType;
 import com.qa.api.exceptions.ApiException;
+import com.qa.api.filters.CustomLoggingFilter;
 import com.qa.api.manager.ConfigManager;
 
 import io.restassured.RestAssured;
@@ -27,7 +28,7 @@ public class RestClient {
 	private RequestSpecification setUpRequest(String baseUrl,AuthType authType,ContentType contentType) {
 		
 		
-		RequestSpecification request = RestAssured.given().log().all().baseUri(baseUrl).contentType(contentType).accept(contentType);
+		RequestSpecification request = RestAssured.given().filter(new CustomLoggingFilter()).baseUri(baseUrl).contentType(contentType).accept(contentType);
 		
 		switch (authType) {
 		case BEARER_TOKEN:
