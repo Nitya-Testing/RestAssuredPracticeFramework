@@ -22,7 +22,7 @@ public class CreateUserWithDeserializationTest extends BaseTest {
 		ConfigManager.set("bearerToken", "gorest_0cZryA6L35BzcMNYPpdV8uoe1FsWLXxIHc8o840jDJs06b8MJ");
 	}
 	
-	@Test
+	@Test()
 	public void getAUserTest() {
 		//POST:
 		

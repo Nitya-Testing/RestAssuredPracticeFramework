@@ -27,7 +27,6 @@ public class CustomLoggingFilter implements Filter {
 
         System.out.println("Status Code: " + response.getStatusCode());
         System.out.println("Response Time: " + (endTime - startTime) + " ms");
-        System.out.println("Response Body: " + response.getBody().asString());
 
         return response;
 	}

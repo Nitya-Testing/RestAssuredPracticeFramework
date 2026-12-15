@@ -1,10 +1,13 @@
 package com.qa.api.base;
 
+
+import org.testng.annotations.AfterTest;
 import org.testng.annotations.BeforeSuite;
 import org.testng.annotations.BeforeTest;
 
 import com.qa.api.client.RestClient;
 import com.qa.api.manager.ConfigManager;
+import com.qa.api.mocking.WireMockSetUp;
 
 import io.qameta.allure.restassured.AllureRestAssured;
 import io.restassured.RestAssured;
@@ -18,6 +21,8 @@ protected static String GO_REST_BASE_URL;
  protected static final String HEROKU_BASIC_AUTH_BASE_URL = "https://the-internet.herokuapp.com";
  protected static final String SPOTIFY_OAUTH_BASE_URL = "https://accounts.spotify.com";
  protected static final String FAKE_PRODUCT_BASE_URL = "https://fakestoreapi.com";
+ protected static final String MOCK_SERVER_BASE_URL = "http://localhost:6060";
+ 
  
  
  
@@ -32,15 +37,21 @@ protected static String GO_REST_BASE_URL;
  //***** RestClient ****************
  protected RestClient restClient;
  
- @BeforeTest
+ @BeforeTest()
  public void setup() {
 	 restClient = new RestClient();
+	 WireMockSetUp.startWireMockServer();
  }
  
  @BeforeSuite
  public void initSetup() {
 	 RestAssured.filters(new AllureRestAssured());
 	 GO_REST_BASE_URL = ConfigManager.get("baseurlgorest");
+ }
+ 
+ @AfterTest
+ public void tearDown() {
+	 WireMockSetUp.stopWireMockServer();
  }
 
 }
